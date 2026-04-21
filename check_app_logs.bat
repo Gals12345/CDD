@@ -1,0 +1,9 @@
+@echo off
+echo Checking app logs for treatment matching...
+echo.
+adb logcat -c
+echo Logs cleared. Now scan an image in the app, then press any key...
+pause
+echo.
+echo Fetching logs...
+adb logcat -d | findstr /C:"DiseaseDetector" /C:"treatment" /C:"Looking for"

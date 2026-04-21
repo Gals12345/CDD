@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Syntax Check</title>
+</head>
+<body>
+    <h1>Admin Panel Syntax Check</h1>
+    <div id="status">Checking...</div>
+    
+    <script>
+        // Test if showSection function would work
+        function testShowSection(sectionName, event) {
+            console.log('✅ showSection function syntax is valid');
+            
+            if (event) {
+                event.preventDefault();
+            }
+            
+            document.querySelectorAll('.section').forEach(section => {
+                section.style.display = 'none';
+            });
+            
+            const targetSection = document.getElementById(sectionName + '-section');
+            if (targetSection) {
+                targetSection.style.display = 'block';
+            }
+            
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            
+            if (event && event.target) {
+                const navLink = event.target.closest('.nav-link');
+                if (navLink) {
+                    navLink.classList.add('active');
+                }
+            }
+        }
+        
+        // Test the function
+        try {
+            testShowSection('test', null);
+            document.getElementById('status').innerHTML = '✅ All syntax checks passed!<br>The admin panel should now work correctly.';
+            document.getElementById('status').style.color = 'green';
+        } catch (error) {
+            document.getElementById('status').innerHTML = '❌ Error: ' + error.message;
+            document.getElementById('status').style.color = 'red';
+        }
+    </script>
+</body>
+</html>

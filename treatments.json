@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-03-06T17:28:55.891799",
+  "treatments": [
+    {
+      "disease_name": "Bacterial Spot",
+      "crop_type": "Papaya",
+      "treatment": "Treatment for Papaya Bacterial Spot:\n\n1. Remove and destroy infected leaves immediately\n2. Apply copper-based bactericides (Copper hydroxide or Copper oxychloride)\n3. Spray every 7-10 days during wet weather\n4. Improve air circulation by proper spacing\n5. Avoid overhead irrigation\n6. Use disease-free planting material\n7. Apply organic mulch to prevent soil splash\n8. Sanitize pruning tools between plants\n\nPrevention:\n- Plant resistant varieties\n- Maintain proper plant nutrition\n- Ensure good drainage\n- Remove plant debris regularly"
+    },
+    {
+      "disease_name": "papaya_bacterial_spot",
+      "crop_type": "Papaya",
+      "treatment": "Treatment for Papaya Bacterial Spot:\n\n1. Remove and destroy infected leaves immediately\n2. Apply copper-based bactericides (Copper hydroxide or Copper oxychloride)\n3. Spray every 7-10 days during wet weather\n4. Improve air circulation by proper spacing\n5. Avoid overhead irrigation\n6. Use disease-free planting material\n7. Apply organic mulch to prevent soil splash\n8. Sanitize pruning tools between plants\n\nPrevention:\n- Plant resistant varieties\n- Maintain proper plant nutrition\n- Ensure good drainage\n- Remove plant debris regularly"
+    },
+    {
+      "disease_name": "Fungal",
+      "crop_type": "Papaya",
+      "treatment": "Treatment for Papaya Fungal Disease:\n\n1. Remove infected plant parts and destroy them\n2. Apply fungicides: Mancozeb, Chlorothalonil, or Azoxystrobin\n3. Spray at 10-14 day intervals\n4. Improve air circulation around plants\n5. Reduce humidity by proper spacing\n6. Water at base of plant, avoid wetting leaves\n7. Apply neem oil as organic alternative\n8. Ensure proper drainage\n\nPrevention:\n- Use disease-resistant varieties\n- Maintain plant vigor with balanced fertilization\n- Prune to improve air flow\n- Remove fallen leaves and debris\n- Rotate crops if possible"
+    },
+    {
+      "disease_name": "papaya_fungal",
+      "crop_type": "Papaya",
+      "treatment": "Treatment for Papaya Fungal Disease:\n\n1. Remove infected plant parts and destroy them\n2. Apply fungicides: Mancozeb, Chlorothalonil, or Azoxystrobin\n3. Spray at 10-14 day intervals\n4. Improve air circulation around plants\n5. Reduce humidity by proper spacing\n6. Water at base of plant, avoid wetting leaves\n7. Apply neem oil as organic alternative\n8. Ensure proper drainage\n\nPrevention:\n- Use disease-resistant varieties\n- Maintain plant vigor with balanced fertilization\n- Prune to improve air flow\n- Remove fallen leaves and debris\n- Rotate crops if possible"
+    }
+  ]
+}

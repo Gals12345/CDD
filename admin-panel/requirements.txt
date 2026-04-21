@@ -1,0 +1,36 @@
+# Flask Backend Dependencies
+Flask==2.3.3
+Flask-CORS==4.0.0
+Flask-SQLAlchemy==3.0.5
+Flask-Login==0.6.3
+Flask-WTF==1.1.1
+Werkzeug==2.3.7
+
+# Machine Learning Dependencies
+tensorflow==2.13.0
+tensorflow-datasets==4.9.3
+numpy==1.24.3
+pandas==2.0.3
+Pillow==10.0.1
+scikit-learn==1.3.0
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Image Processing
+opencv-python==4.8.1.78
+albumentations==1.3.1
+
+# File Handling
+python-multipart==0.0.6
+requests==2.31.0
+
+# Utilities
+python-dotenv==1.0.0
+celery==5.3.4
+redis==5.0.1
+gunicorn==21.2.0
+
+# Development
+pytest==7.4.2
+black==23.9.1
+flake8==6.1.0
